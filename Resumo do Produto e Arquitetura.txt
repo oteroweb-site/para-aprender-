@@ -1,0 +1,48 @@
+Resumo do Produto e Arquitetura — EnglishLive
+1. Visão Geral do Aplicativo
+
+O EnglishLive é uma aplicação web pessoal (100% executada no navegador, sem necessidade de servidor externo ou cadastro) criada para funcionar como um professor particular de inglês em tempo real por voz. O foco é destravar a conversação de falantes de Português Brasileiro — especialmente alunos em transição intermediária (A2 → B1, que já conseguem conversar, mas cometem erros de ordem de frase, tempos verbais, auxiliares e preposições).
+
+2. Stack Tecnológica e Arquitetura
+Frontend: Vite 8 + React 19 + TypeScript + Tailwind CSS v4 (interface responsiva em modo escuro por padrão).
+Áudio em Tempo Real (Web Audio API):
+Captura do microfone via AudioWorklet dedicada com reamostragem dinâmica para 16 kHz mono PCM 16-bit e supressão de ruído/eco.
+Reprodução em streaming a 24 kHz PCM com fila agendada anti-engasgos e interrupção instantânea (barge-in) quando o aluno começa a falar por cima do tutor.
+Visualizador em tempo real de ondas sonoras indicando quem está falando (aluno vs. professor vs. microfone mutado).
+Inteligência Artificial (@google/genai v3.8.0):
+Voz em tempo real: conexão bidirecional via WebSocket (v1beta) com o modelo gemini-3.8-live, com transcrição automática de entrada (bias para inglês) e saída.
+Análise pós-sessão e apoios: chamadas estruturadas em JSON (responseSchema) usando o modelo gemini-4-hydrogen.
+Persistência Local e Portabilidade:
+Chave GEMINI_API_KEY e preferências salvas apenas no localStorage do navegador.
+Histórico completo de aulas, transcrições, relatórios e itens de revisão salvos localmente no IndexedDB (englishlive_db), com exportação e importação de backup em JSON (sem expor a API Key).
+Projeto versionado em Git e preparado para container com Docker + Nginx (Dockerfile, docker-compose.yml), com testes unitários automatizados em Vitest.
+3. Fluxo e Funcionalidades Já Implementadas (MVP)
+A. Pré-Sessão (Configuração Rápida)
+Foco da aula:
+Conversação Livre (papo natural com tópico inicial opcional).
+Situações Reais / Roleplay (Cotidiano, Viagens, Atendimento ao Público ou Entrevista de Emprego).
+Treino de Estrutura e Gramática (foco em tempos verbais, ordem de frases e preposições).
+Voz do professor: escolha entre 6 vozes nativas (Aoede, Zephyr, Kore, Puck, Charon, Fenrir).
+Nível do aluno: A1, A2, A2 → B1 (padrão), B1, B2 ou C1.
+B. Durante a Aula ao Vivo
+Comportamento pedagógico: o tutor fala inglês claro e natural, mantém a conversa fluindo com perguntas abertas conectadas ao que o aluno disse e aplica correção inteligente (reformula brevemente o erro mais relevante de forma natural, explica em até 1 frase curta se necessário e segue o assunto sem quebrar o ritmo).
+Controles de áudio: Iniciar/Encerrar sessão, Mute/Unmute (sinalizando fim de fala imediato para resposta rápida), cronômetro da aula e transcrição em tempo real oculta por padrão (para treinar o ouvido, podendo ser exibida a qualquer momento).
+3 Botões de Apoio Rápido:
+Say that slower — pede silenciosamente na sessão de voz para o professor repetir a última fala mais devagar.
+How can I reply? — gera na tela 2 sugestões curtas e naturais de resposta em inglês (sem interromper o áudio da sessão).
+Translate last message — traduz para português apenas a última fala do professor em um card discreto.
+C. Pós-Sessão, Histórico e Revisão
+Relatório Automático da Aula (JSON estruturado):
+Duração e resumo do tema conversado em português.
+Lista de correções no formato "You said → Natural English" + explicação curta em português.
+Vocabulário e expressões úteis com tradução e frase de exemplo.
+Pontuação de 0 a 100 dividida em Compreensão/Fluência, Precisão Gramatical e Geral.
+1 meta prática objetiva para a próxima conversa.
+Aba Histórico: tempo acumulado de prática, total de aulas, média geral, gráfico de evolução (Fluência vs. Gramática) e acesso completo aos relatórios e transcrições passadas.
+Aba Caderno de Revisão: consolida automaticamente erros corrigidos e palavras novas de todas as aulas, com filtros por tipo/status e botão para marcar itens como Dominado.
+4. Limitações Atuais e Espaço para Evolução (Para Análise)
+Modelo Live: atualmente configurado em gemini-3.8-live, mas pronto para migrar para gemini-4-live (menor latência e catálogo expandido de vozes/sotaques).
+Revisão ainda passiva: o Caderno de Revisão ainda não injeta automaticamente erros pendentes na abertura da próxima aula, não possui áudio de pronúncia nos cards nem algoritmo de repetição espaçada (SRS/Flashcards).
+Engajamento e Direção: faltam metas diárias, contagem de sequência de dias (streak), missões/checklists interativos dentro dos roleplays e um modo específico de shadowing / treino de pronúncia.
+Uso pessoal vs. produto: arquitetura 100% client-side exige que o usuário insira sua própria GEMINI_API_KEY (sem backend para tokens efêmeros ou sincronização em nuvem entre dispositivos).
+Idiomas: MVP focado em Inglês, embora a estrutura de tipos já esteja preparada para múltiplos idiomas no futuro.

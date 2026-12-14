@@ -1,0 +1,44 @@
+Resumo Macro do Produto — EnglishLive
+1. O que é o aplicativo
+
+O EnglishLive é um professor particular de inglês por voz em tempo real, feito para treinar conversação natural no dia a dia. A ideia central é permitir que o aluno converse falando em voz alta como se estivesse em uma aula particular com um nativo paciente — sem precisar agendar horário, sem vergonha de errar e com feedback imediato.
+
+2. Para quem foi pensado e qual problema resolve
+Perfil principal: brasileiros que já entendem o básico e conseguem montar ideias em inglês, mas travam na hora de falar ou cometem erros frequentes de estrutura de frase e tempos verbais (nível de transição do básico para o intermediário).
+Dor que resolve: muita gente sabe ler ou estudar regras, mas não pratica fala e escuta em situações reais. O app foca em tirar o aluno da teoria e colocá-lo para conversar de verdade, corrigindo os vícios de fala sem quebrar o ritmo do papo.
+3. Como funciona a experiência do aluno
+Antes da conversa (Preparação rápida)
+
+O aluno escolhe em poucos segundos como quer treinar naquele dia:
+
+Tipo de treino:
+Conversação Livre (bate-papo natural sobre qualquer tema ou assunto escolhido na hora).
+Situações Reais / Roleplay (simulações práticas de Cotidiano, Viagens, Atendimento ao Público ou Entrevista de Emprego).
+Treino de Estrutura e Gramática (conversa guiada para praticar tempos verbais e montagem correta das frases).
+Personalidade/Voz do professor: escolha entre diferentes vozes naturais.
+Nível de dificuldade: ajustável do iniciante ao avançado (com foco padrão no intermediário em transição).
+Durante a conversa (Aula ao vivo por voz)
+Fluxo natural de diálogo: o professor conduz a conversa em inglês claro e natural, sempre conectando a próxima pergunta ao que o aluno acabou de dizer.
+Correção inteligente sem travar a aula: quando o aluno erra uma estrutura ou tempo verbal, o professor não dá uma palestra longa — ele mostra rapidamente como um nativo diria aquela frase, explica em uma frase curta se precisar e já segue a conversa.
+Foco no ouvido primeiro: a transcrição em texto da conversa começa escondida por padrão, para forçar o aluno a treinar a escuta, mas pode ser aberta com um clique se ele ficar em dúvida.
+Indicador visual de fala: mostra claramente na tela quando o aluno está sendo ouvido e quando o professor está falando, além de botão para silenciar o microfone quando necessário.
+3 botões de "socorro" na hora do aperto:
+Falar mais devagar: pede para o professor repetir a última fala com mais calma.
+Como posso responder?: mostra na tela 2 sugestões curtas de resposta em inglês para ajudar o aluno a destravar sem interromper a aula.
+Traduzir última fala: mostra em português apenas a última frase dita pelo professor.
+Depois da conversa (Feedback e Evolução)
+Relatório automático da aula: ao encerrar, o aluno recebe um resumo completo contendo:
+Duração da conversa e resumo do que foi falado.
+Lista do que errou no formato “O que você disse → Como um nativo diria”, com explicação simples em português do porquê.
+Palavras e expressões úteis que surgiram na aula, com tradução e exemplo.
+Notas de 0 a 100 separadas em Compreensão/Fluência e Precisão Gramatical.
+1 meta prática específica para focar na próxima aula.
+Histórico de Evolução: mostra o tempo total já praticado, a lista de todas as aulas anteriores com seus relatórios e um gráfico acompanhando a evolução das notas ao longo do tempo.
+Caderno de Revisão: reúne automaticamente todas as correções e palavras novas de todas as aulas passadas em um só lugar, permitindo filtrar e marcar o que o aluno já domina antes de começar a próxima sessão.
+Portabilidade dos estudos: permite exportar e importar um arquivo com todo o histórico e caderno de revisão para não perder o progresso.
+4. O que o aplicativo ainda NÃO tem (pontos em aberto para novas ideias)
+Revisão ainda é passiva: o Caderno de Revisão guarda os erros e palavras novas, mas ainda não transforma isso em exercícios ativos, jogos, áudio para ouvir de novo ou cobrança automática na aula seguinte.
+Sem metas de rotina: não há ainda um sistema de meta diária, contagem de dias seguidos praticando ou lembretes de hábito.
+Roleplays sem objetivos visuais: nas simulações reais (viagem, entrevista, etc.), ainda não há uma lista de "missões" na tela para guiar o aluno durante o diálogo.
+Sem treino específico de pronúncia: o foco atual é fluência e estrutura na conversa, sem um modo dedicado apenas a repetir frases e avaliar a pronúncia palavra por palavra.
+Foco exclusivo em inglês: embora pense em outros idiomas no futuro, hoje toda a experiência está voltada apenas para o inglês.
